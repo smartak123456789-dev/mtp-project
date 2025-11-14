@@ -1,0 +1,5 @@
+Flask>=2.2
+python-dotenv
+# install the official google genai SDK - double-check package name in README
+google-genai>=0.1
+requests
